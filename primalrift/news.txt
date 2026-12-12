@@ -1,0 +1,18 @@
+// PRIMAL RIFT NEWS: the WEBSITE copy. Players get it without an app update.
+// Lives on the site at: https://varanofficial.github.io/primalrift/news.txt
+// (in the site's GitHub repo: a folder "primalrift" in the root, this file inside it). Edit, commit, and players see it
+// within about 10 minutes, the next time they open the main menu (the game checks at most every 30 minutes).
+//
+// Same format as the built-in file (Assets/_PRIMALRIFT/Resources/News.txt):
+//   === KIND | ID | yyyy-mm-dd | TITLE      KIND = UPDATE, NEWS or EVENT
+//   ## heading   - bullet   blank line = a gap   lines starting with // are skipped
+// - IDs are unique and never change (they're how the game remembers what a player read).
+// - An entry with the same ID as a built-in one replaces it (to fix a typo in shipped notes).
+// - A date in the future keeps the entry hidden until that day.
+// - To take website news down, delete its entry here (don't delete the whole file: then players keep the last copy).
+// - Plain text only. Keep it Teen-friendly: no other store names, no outside payment links, no promises
+//   the game doesn't keep yet.
+// - Test before uploading: Tools > PRIMAL RIFT > Gameplay > News: Preview the Website File From the Project
+
+=== NEWS | web-news-live | 2026-12-13 | News Straight From Us
+This note came from our website. From now on, news and event dates can reach you without an app update.
