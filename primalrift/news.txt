@@ -14,5 +14,19 @@
 //   the game doesn't keep yet.
 // - Test before uploading: Tools > PRIMAL RIFT > Gameplay > News: Preview the Website File From the Project
 
+=== UPDATE | v1.0.2 | 2026-12-13 | 1.0.2 · The Garage Update
+Stickers, tuning and a lot of racing polish.
+
+- New: car stickers, 10 designs, also seen online
+- New: Tuning, upgrade acceleration and top speed
+- New: RACE PHOTO button and a NEWS bell
+- Paint now matches the colour you pick, wheels too
+- Beat Act I to win the free TOXIC paint
+- Reworked pause menu: RESPAWN and PHOTO MODE up front
+- Fewer ads: only after a finished race
+- Tap-to-respawn, softer road edges, Meridian walls
+- Rivals boost like you; choose your online server
+- Calmer race starts and many fixes
+
 === NEWS | web-news-live | 2026-12-13 | News Straight From Us
 This note came from our website. From now on, news and event dates can reach you without an app update.
