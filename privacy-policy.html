@@ -16,7 +16,7 @@
 <div class="legal-wrap">
 
     <h1>Privacy Policy</h1>
-    <p class="legal-updated">Equiaux Games &nbsp;·&nbsp; Last updated 13 December 2026</p>
+    <p class="legal-updated">Equiaux Games &nbsp;·&nbsp; Last updated 14 December 2026</p>
 
     <p>This Privacy Policy describes how <strong>Equiaux</strong> ("we", "us", or "our") handles information across our games, including <strong>PRIMALRIFT</strong> (Android and PC) and <strong>Fast Food Rush</strong> (Android), and any future iOS versions (each, "the Game"). Some sections apply only to titles or platforms with specific features (e.g. online multiplayer, ads) and are marked accordingly.</p>
 
@@ -35,8 +35,17 @@
         <li><strong>Device information</strong> — device model, OS version, language, and approximate region (inferred in part from your IP address, for legal compliance, ad delivery and statistics).</li>
         <li><strong>Usage statistics</strong> <em>— PRIMALRIFT on Android</em> — anonymous gameplay events sent to Google Firebase Analytics: which screens and maps are opened, when a race starts and finishes (game mode, track, finishing place), story chapter results, the graphics setting, and session information (app opens, play time, app version). These are linked only to a random app-instance ID created by Firebase, <strong>not</strong> to your name, an account, or the advertising ID, and are <strong>never used for advertising</strong>.</li>
         <li><strong>Diagnostics</strong> <em>— PRIMALRIFT on Android</em> — when the Game crashes or hits a serious error, Firebase Crashlytics sends a crash report: the technical error, device model, OS version, app version, the screen you were on, and a random installation ID. We use it only to fix bugs.</li>
-        <li><strong>Gameplay progress</strong> — coins, progress, unlocks, garage and settings. Stored <strong>locally on your device only</strong>; your save file is never uploaded to us or anyone else.</li>
+        <li><strong>Gameplay progress</strong> — coins, progress, unlocks, garage and settings. Stored <strong>locally on your device</strong>. Your save file is never uploaded to us. On Android, PRIMALRIFT can also keep a backup copy in <strong>your own Google account</strong> through Google Play Games (see below).</li>
     </ul>
+
+    <p><strong>Google Play Games</strong> <em>— PRIMALRIFT on Android</em></p>
+    <p>PRIMALRIFT uses Google Play Games Services, which signs you in with your Google Play Games profile. Through it:</p>
+    <ul>
+        <li><strong>Cloud backup</strong> — while you are signed in and the <strong>CLOUD BACKUP</strong> switch (Settings → ACCOUNT) is on, the Game stores <strong>one backup copy of your game progress</strong> (the same encrypted save file kept on your device, plus your level and coin count so the Game can show what a backup contains) in Google Play Games Saved Games. It sits in <strong>your Google account's storage</strong>, not on our servers, and we cannot read it or access it. It is used only to restore your progress on a new or reset device.</li>
+        <li><strong>Achievements</strong> — trophies you unlock in the Game are also recorded as Google Play Games achievements on your Play Games profile.</li>
+        <li>The Game receives your <strong>Play Games player ID and display name</strong> from Google. They are used only on your device (to show who is signed in and to keep the backup and achievements with the right profile) and are not sent to us.</li>
+    </ul>
+    <p>Signing in is optional, and you can play without it. Google handles your Play Games profile, saved games and achievements under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
 
     <p><strong>Photos and video clips</strong> <em>— PRIMALRIFT</em></p>
     <p>Photo Mode pictures and the optional intro clip (a short recording of the race start) are created on your device. The clip records <strong>only the game's own picture and sound</strong>, never your camera or microphone. They are saved to your device's gallery only when you tap <strong>SAVE</strong>, and leave the device only if you choose to share them yourself. We never receive them. The intro clip can be switched off in Settings.</p>
@@ -70,6 +79,10 @@
             <tr>
                 <td><strong>Photon Fusion (Exit Games)</strong> <em>— online multiplayer titles only (e.g. PRIMALRIFT)</em></td>
                 <td>Real-time online multiplayer networking</td>
+            </tr>
+            <tr>
+                <td><strong>Google Play Games Services</strong> <em>— PRIMALRIFT, Android</em></td>
+                <td>Optional sign-in, cloud backup of your progress (Saved Games) and achievements</td>
             </tr>
             <tr>
                 <td><strong>Google Play / Apple App Store</strong></td>
@@ -122,7 +135,7 @@
     <p>Our Games are intended for a general audience and are not directed at children under the age of 13 (or the equivalent minimum age in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal information through a Game, please contact us and we will delete it promptly.</p>
 
     <h2>7. Data Storage, Retention and Security</h2>
-    <p>All gameplay progress (coins, progress, unlocks, settings) is stored <strong>locally on your device</strong>, encrypted and protected against tampering. We do not operate servers that store your personal gameplay data.</p>
+    <p>All gameplay progress (coins, progress, unlocks, settings) is stored <strong>locally on your device</strong>, encrypted and protected against tampering. We do not operate servers that store your personal gameplay data. The optional PRIMALRIFT cloud backup on Android is kept in your own Google account through Google Play Games (see section 1), not by us.</p>
     <p><strong>In-game news</strong> <em>— PRIMALRIFT</em>: the Game downloads a plain text news file from this website (varanofficial.github.io, hosted by GitHub Pages) to show update notes and event dates. The request contains no personal or gameplay data. Like any web request, it reveals your device's IP address to the hosting provider (GitHub), which handles it under its own privacy policy.</p>
     <ul>
         <li><strong>Usage statistics</strong> (Firebase Analytics): kept for 14 months, then deleted automatically.</li>
@@ -130,12 +143,14 @@
         <li><strong>Multiplayer session data</strong> (Photon): not kept by us after the session ends.</li>
         <li><strong>Advertising data</strong> (AdMob): kept by Google under Google's own retention policy.</li>
         <li><strong>Your save data</strong>: stays on your device until you delete it (see below).</li>
+        <li><strong>Your cloud backup and achievements</strong> (Google Play Games, PRIMALRIFT on Android): kept in your Google account until you delete them (see below).</li>
     </ul>
 
     <h2>8. Your Rights and Deleting Your Data</h2>
     <p>Depending on your location you may have rights to access, correct, delete, or restrict the processing of data held about you, to object to processing, and to withdraw consent at any time (via the in-game <strong>"Privacy"</strong> option).</p>
     <ul>
-        <li><strong>Delete your game data:</strong> uninstall the Game, or go to your device's Settings → Apps → the Game → Storage → Clear data. This permanently deletes your progress, as it exists only on your device.</li>
+        <li><strong>Delete your game data:</strong> uninstall the Game, or go to your device's Settings → Apps → the Game → Storage → Clear data. This permanently deletes the progress on that device. A cloud backup, if you made one, stays in your Google account until you delete it as described below.</li>
+        <li><strong>Delete your cloud backup</strong> <em>— PRIMALRIFT on Android</em>: Settings → ACCOUNT → <strong>DELETE CLOUD DATA</strong> removes the backup from your Google account (the progress on your device stays). Turning <strong>CLOUD BACKUP</strong> off stops new backups. You can also delete the Game's Play Games data, including saved games and achievements, from your Google Play Games profile settings.</li>
         <li><strong>Statistics and crash reports</strong> are not linked to your name or any account, so we usually cannot pick out your records; they are deleted automatically after the periods above. You can still email us with any request and we will do what the services' tools allow.</li>
         <li>For data held by third-party services (AdMob, Photon, Firebase), you can also refer to their respective privacy policies.</li>
     </ul>
