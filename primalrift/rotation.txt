@@ -1,0 +1,5 @@
+# PRIMAL RIFT - Quick Join rotation (the game reads this; times are UTC).
+# slotMinutes: how long each live event runs (5-240).
+# order: the events in turn - cup = Knockout Cup, phantom = Phantom Cup passive, phantomx = Phantom Cup offensive.
+slotMinutes=20
+order=cup,phantom,phantomx
