@@ -1,5 +1,10 @@
 # PRIMAL RIFT - Quick Join rotation (the game reads this; times are UTC).
 # slotMinutes: how long each live event runs (5-240).
-# order: the events in turn - cup = Knockout Cup, phantom = Phantom Cup passive, phantomx = Phantom Cup offensive.
+# order: the events in turn for 1.0.7 and older - cup = Knockout Cup, phantom = Phantom Cup passive, phantomx = Phantom Cup offensive.
+# events: the events in turn for 1.0.8 and newer (they read this line, not order). The same names, plus a camera:
+#   -top = TOP-DOWN (everyone on the top-down camera), -fpr = FPR, first-person racer (everyone on the bonnet camera).
+#   cup-top = TOP-DOWN CUP, cup-fpr = FPR CUP, phantom-top, phantom-fpr, phantomx-top, phantomx-fpr.
+#   Keep cup, phantom and phantomx taking turns so each comes once an hour.
 slotMinutes=20
 order=cup,phantom,phantomx
+events=cup,phantom,phantomx-top,cup-fpr,phantom-top,phantomx,cup,phantom,phantomx-fpr,cup-top,phantom-fpr,phantomx
