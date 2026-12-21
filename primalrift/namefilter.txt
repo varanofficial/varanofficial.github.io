@@ -1,0 +1,15 @@
+# PRIMAL RIFT - extra driver-name filter (1.0.8 and newer read this at start; no new build needed).
+# Keys: one per line, comma lists, a key may repeat on more lines. Case, spaces and symbols don't matter:
+# names=Bad Guy 99 also catches "badguy99" and "Bad.Guy 99" (digits count: not "Bad Guy 98").
+# Words also see through number-for-letter spellings (words=b1tch is the same as bitch).
+#   anywhere = blocked inside any word. Long, clearly rude words only (3 letters at least): a short one blocks innocent names.
+#   words    = blocked only as a whole word (+ a plural s). For short words that hide inside innocent ones.
+#   names    = exact driver names to block. From player reports: Firebase event player_report, parameter reported_name.
+#              That player is asked for a new name at the main menu; everyone else sees RACER 1234.
+#   allow    = exact driver names that pass even if a word catches them (fixes a false block).
+# The built-in words are in Assets/_PRIMALRIFT/Scripts/Managers/NameFilter.cs.
+# Test before pushing: Tools > PRIMAL RIFT > Gameplay > Name Filter: Load the Website File (local copy).
+anywhere=
+words=
+names=
+allow=grass hat,brass hat,bass lick
