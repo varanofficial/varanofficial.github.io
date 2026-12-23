@@ -52,6 +52,64 @@ and also use paid third party assets and unity assets and tools where required.
             two dozen low-poly worlds, knockout cups, brawls, time trials and
             online multiplayer. Built with Unity 6.
         </p>
+        <!-- RIFT PASS seasons: 1 + 2 open from the start; primalrift/seasons.txt (live=) opens the COMING SOON ones -
+             the game reads the same line. Pictures: primalrift/seasons/s<n>.jpg (a car picture stands in until then). -->
+        <div class="seasons-head">Rift Pass seasons</div>
+        <p class="seasons-note">Seasons never end. Race any of them, in any order — each keeps its own progress.</p>
+        <div class="seasons">
+            <div class="season" data-season="1">
+                <div class="season-pic">
+                    <img src="primalrift/seasons/s1.jpg" alt="Season 1: Wasteland" loading="lazy"
+                         onerror="this.onerror=null; this.src='primalrift/seasons/s1-car.png'; this.classList.add('car');">
+                    <span class="season-chip">SEASON 1</span>
+                    <span class="season-lock">COMING SOON</span>
+                </div>
+                <div class="season-body">
+                    <div class="season-name">WASTELAND</div>
+                    <div class="season-cars">Dune Buggy · Ram Hauler · Spiked Raider</div>
+                    <div class="season-state">LIVE NOW</div>
+                </div>
+            </div>
+            <div class="season" data-season="2">
+                <div class="season-pic">
+                    <img src="primalrift/seasons/s2.jpg" alt="Season 2: Rally Raid" loading="lazy"
+                         onerror="this.onerror=null; this.src='primalrift/seasons/s2-car.png'; this.classList.add('car');">
+                    <span class="season-chip">SEASON 2</span>
+                    <span class="season-lock">COMING SOON</span>
+                </div>
+                <div class="season-body">
+                    <div class="season-name">RALLY RAID</div>
+                    <div class="season-cars">Safari Wagon · Rally Hatch · Desert Trophy Truck</div>
+                    <div class="season-state">LIVE NOW</div>
+                </div>
+            </div>
+            <div class="season soon" data-season="3">
+                <div class="season-pic">
+                    <img src="primalrift/seasons/s3.jpg" alt="Season 3: Frozen" loading="lazy"
+                         onerror="this.onerror=null; this.src='primalrift/seasons/s3-car.png'; this.classList.add('car');">
+                    <span class="season-chip">SEASON 3</span>
+                    <span class="season-lock">COMING SOON</span>
+                </div>
+                <div class="season-body">
+                    <div class="season-name">FROZEN</div>
+                    <div class="season-cars">Research Rover · Plough Truck · Ice Racer</div>
+                    <div class="season-state">COMING SOON</div>
+                </div>
+            </div>
+            <div class="season soon" data-season="4">
+                <div class="season-pic">
+                    <img src="primalrift/seasons/s4.jpg" alt="Season 4: World Streets" loading="lazy"
+                         onerror="this.onerror=null; this.src='primalrift/seasons/s4-car.png'; this.classList.add('car');">
+                    <span class="season-chip">SEASON 4</span>
+                    <span class="season-lock">COMING SOON</span>
+                </div>
+                <div class="season-body">
+                    <div class="season-name">WORLD STREETS</div>
+                    <div class="season-cars">Kei Truck · Big Rig · Finned Cruiser</div>
+                    <div class="season-state">COMING SOON</div>
+                </div>
+            </div>
+        </div>
         <div class="game-links">
             <a href="privacy-policy.html">Privacy Policy</a>
             <a href="terms-of-service.html">Terms of Service</a>
@@ -91,6 +149,23 @@ and also use paid third party assets and unity assets and tools where required.
     &nbsp;&middot;&nbsp;
     <a href="terms-of-service.html">Terms of Service</a>
 </footer>
+
+<script>
+// RIFT PASS seasons: open the COMING SOON cards that primalrift/seasons.txt lists (live=3,4) — the game reads the same line
+fetch('primalrift/seasons.txt?t=' + Date.now())
+    .then(function (r) { return r.ok ? r.text() : ''; })
+    .then(function (t) {
+        var line = t.split('\n').map(function (l) { return l.split('#')[0].trim(); })
+                    .filter(function (l) { return /^live\s*=/i.test(l); })[0] || '';
+        var open = (line.split('=')[1] || '').split(/[\s,;]+/).filter(Boolean);
+        document.querySelectorAll('.season.soon').forEach(function (el) {
+            if (open.indexOf(el.getAttribute('data-season')) < 0) return;
+            el.classList.remove('soon');
+            el.querySelector('.season-state').textContent = 'LIVE NOW';
+        });
+    })
+    .catch(function () {});
+</script>
 
 </body>
 </html>

@@ -1,0 +1,11 @@
+# PRIMAL RIFT - RIFT PASS seasons (the game reads this from 1.0.9; the website's season cards read it too).
+# Every season is already inside the game. Seasons 1 and 2 are open from the start; 3 and 4 show as COMING SOON.
+#
+# live: the COMING SOON seasons that are open now, for example   live=3   or   live=3,4
+#
+# Before opening a season:
+#   1. its Play Console product (com.primalrift.pass.s3 / com.primalrift.pass.s4) must be ACTIVE
+#   2. add a News entry to news.txt the same day, so players hear about it
+# A phone that has seen a season open keeps it open (nobody who bought it can lose it), so removing a number here
+# won't close it again on those phones.
+live=
