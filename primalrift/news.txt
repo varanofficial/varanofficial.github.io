@@ -14,15 +14,6 @@
 //   the game doesn't keep yet.
 // - Test before uploading: Tools > PRIMAL RIFT > Gameplay > News: Preview the Website File From the Project
 
-=== NEWS | coming-view-cups | 2026-12-21 | Coming Next: TOP-DOWN CUP & FPR CUP
-Two new ways to race online arrive with the next update.
-
-- TOP-DOWN CUP: the Knockout Cup with everyone on the top-down camera
-- FPR CUP: first-person racer, everyone drives from the bonnet camera
-- Phantom Cup PASSIVE and OFFENSIVE get both views too
-- They take turns with the classic cups on the RIFT SCANNER, so everyone races the same event
-- Also coming: QUICK CHAT with emojis, and tyre marks and smoke on the road
-
 === UPDATE | v1.0.2 | 2026-12-13 | 1.0.2 · The Garage Update
 Stickers, tuning and a lot of racing polish.
 
